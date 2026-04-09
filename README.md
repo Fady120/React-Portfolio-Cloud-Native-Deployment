@@ -1,4 +1,4 @@
-# React Portfolio – Cloud-Native Deployment
+# React Portfolio – CI/CD
 
 This project is a customized version of a React-based portfolio website. Building upon the original design, I've integrated containerization using Docker, orchestrated deployment with Kubernetes manifests, automated CI with GitHub Actions, and implemented GitOps-based CD using ArgoCD.
 
@@ -20,7 +20,7 @@ docker build -t react-portfolio .
 ### Run the Container
 
 ```bash
-docker run -p 3000:80 react-portfolio
+docker run -p 3000:3000 react-portfolio
 ```
 
 The application will be accessible at `http://localhost:3000`.
